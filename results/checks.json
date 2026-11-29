@@ -1,0 +1,35 @@
+{
+  "arm": {
+    "roundtrip": 2.9976021664879227e-15,
+    "power_error": 1.6638512789768356e-10,
+    "min_dissipation": 0.028234296483089043,
+    "min_inertia_eigenvalue": 0.23287687162532628,
+    "midpoint_error_dt_0.01": 0.00025937860849012395
+  },
+  "cartpole": {
+    "roundtrip": 1.7763568394002505e-15,
+    "power_error": 6.411493558289294e-11,
+    "min_dissipation": 0.005033836284253386,
+    "min_inertia_eigenvalue": 0.27902378191447524,
+    "midpoint_error_dt_0.01": 0.00011093457897681791
+  },
+  "chain": {
+    "roundtrip": 2.310651670001107e-15,
+    "power_error": 5.752553988713771e-11,
+    "min_dissipation": 0.04319583887435343,
+    "min_inertia_eigenvalue": 0.8461075876452123,
+    "midpoint_error_dt_0.01": 0.0002649799559257815
+  },
+  "sarcos": {
+    "roundtrip": 2.5590640717609858e-14,
+    "power_error": 3.3480382910511253e-09,
+    "min_dissipation": 0.15591401103299357,
+    "min_inertia_eigenvalue": 0.07965698038840126,
+    "midpoint_error_dt_0.01": 0.0025220336181774883
+  },
+  "assembly": {
+    "roundtrip": 1.9290125052862095e-15,
+    "power_error": 1.809041805245215e-10,
+    "min_dissipation": 0.09365087825048876
+  }
+}
